@@ -36,7 +36,7 @@ The retained [traffic study](results/traffic.md) re-prices the route chosen on s
 
 ## Reproduce
 
-Heavy measurements run on GitHub Actions through `scale.yml`. Python dependencies: NumPy, pandas and PyArrow. Rust dependencies are locked in `Cargo.lock`. Local checks:
+`python gate.py` runs the checks. Python dependencies: NumPy, pandas and PyArrow. Rust dependencies are locked in `Cargo.lock`. Local checks:
 
 ```sh
 cargo fmt --check
